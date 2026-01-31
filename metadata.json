@@ -1,0 +1,7 @@
+{
+  "name": "Rank Up Fitness",
+  "description": "A gamified home workout application for gamers. Level up your character in real life with XP-based progression, ranks from Bronze to Master, and a futuristic dark gamer UI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
